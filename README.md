@@ -78,3 +78,7 @@ For implementation details, please refer to:
   evaluation implementation.
 - `CORE_EVAL_COMMANDS.md` for reproducible commands covering the retained
   baseline and final models.
+
+## Final-Model-Video
+
+Youtube:https://www.youtube.com/channel/UCQdr_tJWZJMCMw2nmXMATBg
